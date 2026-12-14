@@ -8,7 +8,7 @@ Portfólio prático de desenvolvimento, modelagem e automação na plataforma **
 
 ## Projeto Mais Recente: NexoSpaces
 
-Projeto autoral, construído e documentado em público — simula o desenho e a construção de uma solução de ITSM/ESM para uma rede fictícia de coworking premium. Diferente de um projeto guiado direto pelo build, começa pela camada que normalmente fica invisível: descoberta de negócio e mapeamento formal de processo em ITIL, antes de qualquer tabela ser criada no Studio.
+Projeto autoral de portfólio, de treino, com os avanços divulgados no LinkedIn. Simula o desenho e a construção de uma solução de ITSM/ESM para uma rede fictícia de coworking premium. Diferente de um projeto guiado direto pelo build, começa pela camada que normalmente fica invisível: descoberta de negócio e mapeamento formal de processo em ITIL, antes de qualquer tabela ser criada no Studio.
 
 - **Descoberta & Arquitetura:** briefing de negócio, levantamento de requisitos (as-is/to-be) e mapeamento das 7 práticas ITIL do dia a dia da operação (Incident, Problem, Change, Request Fulfillment, Knowledge, SLA/OLA/UC, CMDB) — com diagrama de dependência entre ativos.
 - **Escopo e Governança:** aplicação isolada (`x_nexospaces`) com controle de acesso por papéis (`nexospaces_admin` / `nexospaces_user`).
@@ -17,7 +17,7 @@ Projeto autoral, construído e documentado em público — simula o desenho e a 
 - **Service Portal:** vitrine para membros (`/nexospaces`) com identidade visual própria, acompanhamento de status da solicitação e Base de Conhecimento com sugestão automática na busca.
 - **Platform Analytics:** dashboard gerencial com visualizações rastreáveis, uma a uma, às métricas de sucesso definidas na etapa de descoberta.
 
-🔄 **Em construção, em público** — cada etapa é documentada e publicada conforme avança.
+🔄 **Em construção** — cada etapa é documentada e publicada conforme avança.
 
 📄 [Ver documentação completa do projeto →](/projetos/nexo-spaces/)
 
@@ -39,7 +39,7 @@ Case prático completo de implementação de uma aplicação escopada na Now Pla
 Fluxo completo de solicitação de reparo de equipamentos corporativos via Service Portal — do pedido à aprovação, execução e encerramento automatizado.
 
 - **Tecnologias:** Flow Designer, IntegrationHub, Service Portal, GlideAjax, Script Includes, CMDB/Asset Management.
-- **Status:** Concluído / Em evolução contínua.
+- **Status:** Em desenvolvimento.
 
 ---
 
