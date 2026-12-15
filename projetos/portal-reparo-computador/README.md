@@ -28,5 +28,5 @@ Próximos passos: Import Sets para a carga de ativos e um Workspace para a equip
 ## Onde está
 
 - [scripts/](scripts/): o Script Include foi recuperado de prints do código original; o Client Script é uma implementação de referência, porque o original não entrou no update set
-- [update-sets/](update-sets/)
+- [update-sets/](update-sets/): o update set da integração de CEP pelo IntegrationHub (PRC-03B); os das outras sprints foram exportados vazios, como explica a [arquitetura](docs/arquitetura.md)
 - [docs/arquitetura.md](docs/arquitetura.md): decisões técnicas

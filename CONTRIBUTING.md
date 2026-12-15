@@ -43,3 +43,15 @@ Ou, para mensagens mais longas, prefira abrir o editor padrão:
 ```bash
 git commit
 ```
+
+## Nomes de update sets
+
+O arquivo XML tem o mesmo nome do update set na instância, para quem importa encontrar no PDI o que viu aqui.
+
+| Tipo | Padrão | Exemplo |
+| ---- | ------ | ------- |
+| Entrega incremental (sprint ou etapa) | `ID_descricao-curta` | `PRC-03B_cep-integrationhub` |
+| Versão fechada, pronta para teste | `APP_vX.Y.Z` | `TOYSTORE_v1.0.0` |
+
+Os arquivos ficam na pasta `update-sets/` de cada projeto. Entregas originais de bootcamp mantêm o nome com que foram entregues.
+

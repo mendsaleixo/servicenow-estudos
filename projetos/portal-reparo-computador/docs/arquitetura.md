@@ -29,7 +29,7 @@ Service Portal (Catalog Item)
    Catalog Task [sc_task] · Configuration Item [cmdb_ci_computer]
 ```
 
-O projeto foi construído em sprints incrementais (PRC-01 a PRC-05), cada um com seu próprio Update Set — ver [`update-sets/`](../update-sets/) e o roadmap no [README](../README.md#3-roadmap).
+O projeto foi construído em sprints incrementais (PRC-01 a PRC-05); o que cada sprint entregou está na tabela de componentes, no fim deste documento.
 
 ---
 
@@ -58,7 +58,7 @@ O mesmo problema (RN002: preencher endereço a partir do CEP) foi resolvido de d
 | Componentes            | Client Script (`onChange`) + Script Include (`ViaCEPIntegration`) + `RESTMessageV2`                                                          | Connection & Credential Alias (`ViaCEP`) + IntegrationHub Action (Flow Designer)                                    |
 | Onde a lógica mora     | Código JavaScript (server-side, chamado via GlideAjax)                                                                                       | Visual, dentro de uma Action reutilizável no Flow Designer                                                          |
 | Reutilização           | Precisa ser chamada explicitamente via GlideAjax em cada Client Script                                                                       | Reutilizável como step em qualquer Flow/Action, sem escrever script                                                 |
-| Arquivos deste projeto | [`scripts/client-script-cep.js`](../scripts/client-script-cep.js), [`scripts/script-include-viacep.js`](../scripts/script-include-viacep.js) | [`update-sets/PRC-03B-integracao-cep-integrationhub.xml`](../update-sets/PRC-03B-integracao-cep-integrationhub.xml) |
+| Arquivos deste projeto | [`scripts/client-script-cep.js`](../scripts/client-script-cep.js), [`scripts/script-include-viacep.js`](../scripts/script-include-viacep.js) | [`update-sets/PRC-03B_cep-integrationhub.xml`](../update-sets/PRC-03B_cep-integrationhub.xml) |
 
 O Script Include real (`ViaCEPIntegration`) chama a API pública `https://viacep.com.br/ws/{cep}/json/` via `RESTMessageV2` e devolve `rua`, `bairro`, `cidade` e `uf` em JSON:
 
@@ -96,15 +96,15 @@ Todas as notificações usam o campo `requested_for` do RITM para identificar o 
 
 ---
 
-## Componentes e Update Sets por sprint
+## Componentes por sprint
 
-| Sprint  | Update Set                                                                                              | Entrega técnica                       |
-| ------- | ------------------------------------------------------------------------------------------------------- | ------------------------------------- |
-| PRC-01  | [`PRC-01-catalog-item.xml`](../update-sets/PRC-01-catalog-item.xml)                                     | Catalog Item + variáveis              |
-| PRC-02  | [`PRC-02-ui-policies.xml`](../update-sets/PRC-02-ui-policies.xml)                                       | UI Policies (RN007-RN009)             |
-| PRC-03A | [`PRC-03A-integracao-cep-glideajax.xml`](../update-sets/PRC-03A-integracao-cep-glideajax.xml)           | Client Script + Script Include + REST |
-| PRC-03B | [`PRC-03B-integracao-cep-integrationhub.xml`](../update-sets/PRC-03B-integracao-cep-integrationhub.xml) | Connection Alias + Action             |
-| PRC-04  | [`PRC-04-flow-aprovacao.xml`](../update-sets/PRC-04-flow-aprovacao.xml)                                 | Flow Designer (aprovação + tasks)     |
-| PRC-05  | [`PRC-05-notificacoes.xml`](../update-sets/PRC-05-notificacoes.xml)                                     | Eventos + Notifications               |
+| Sprint | Entrega técnica | Update set |
+|---|---|---|
+| PRC-01 | Catalog Item + variáveis | - |
+| PRC-02 | UI Policies (RN007-RN009) | - |
+| PRC-03A | Client Script + Script Include + REST | - |
+| PRC-03B | Connection Alias + Action | [`PRC-03B_cep-integrationhub.xml`](../update-sets/PRC-03B_cep-integrationhub.xml) |
+| PRC-04 | Flow Designer (aprovação + tasks) | - |
+| PRC-05 | Eventos + Notifications | - |
 
-> Os Update Sets PRC-01, 02, 03A, 04 e 05 exportaram apenas o registro-container (ficaram capturados como `in progress`, sem as customizações dentro) — por isso `scripts/` precisou ser reconstruído a partir dos screenshots, e não há XML com o conteúdo completo dessas customizações. Só o PRC-03B exportou o conteúdo real (Action do IntegrationHub).
+> Os Update Sets PRC-01, 02, 03A, 04 e 05 exportaram apenas o registro-container (ficaram capturados como `in progress`, sem as customizações dentro) — por isso `scripts/` precisou ser reconstruído a partir dos screenshots, e esses XMLs vazios foram retirados do repositório. Só o PRC-03B exportou o conteúdo real (Action do IntegrationHub).

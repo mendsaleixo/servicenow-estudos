@@ -10,7 +10,7 @@ Aqui ficam o código e a documentação dos meus projetos ServiceNow. A apresent
 | [AuMiau Pet Shop](projetos/aumiau-virada-servicenow) | Virada ServiceNow 2 · 4MATT (ago/2026) | XML exportado da aplicação e prints por lab |
 | [Toy Store](https://github.com/mendsaleixo/sn-toy-store) | Virada ServiceNow 1 · 4MATT (fev–mar/2026) | Repositório próprio, ligado ao PDI pelo Source Control |
 | [NexoSpaces](projetos/nexo-spaces) | Projeto pessoal, em construção | Documentação por etapa; código no repositório [sn-nexospaces](https://github.com/mendsaleixo/sn-nexospaces) |
-| [Portal de Reparo de Computadores](projetos/portal-reparo-computador) | Projeto de treino, em desenvolvimento | Scripts e prints por sprint |
+| [Portal de Reparo de Computadores](projetos/portal-reparo-computador) | Projeto de treino, em desenvolvimento | Scripts e prints por sprint, e o update set da integração com o IntegrationHub |
 
 Os projetos com repositório próprio são versionados pelo Source Control durante a construção. A versão fechada, pronta para testar, sai como update set.
 
