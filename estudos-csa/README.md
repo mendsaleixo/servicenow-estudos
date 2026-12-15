@@ -1,6 +1,6 @@
 # Estudos — Certificação ServiceNow CSA
 
-[← Voltar ao portfólio principal](../README.md)
+[← Voltar](../README.md)
 
 Material de estudo organizado por bloco temático para a certificação **Certified System Administrator (CSA)**. Cada bloco reúne um checklist dos tópicos cobrados na prova, com links relativos para os artigos e entregáveis já produzidos neste repositório.
 
