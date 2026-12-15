@@ -34,11 +34,11 @@ OR, e as duas condições de State formam outro grupo ligado por OR. Os dois
 grupos são ligados por AND — resultando apenas em incidentes prioritários
 que ainda estão ativos.
 
-![Filtro montado no painel - condições visíveis](prints/filtro1-condicoes.png)
+![Filtro montado no painel - condições visíveis](screenshots/filtro1-condicoes.png)
 
-![Lista com filtro aplicado - incidentes prioritários](prints/filtro1-aplicado.png)
+![Lista com filtro aplicado - incidentes prioritários](screenshots/filtro1-aplicado.png)
 
-![Filtro salvo na barra lateral de navegação](prints/filtro1-salvo.png)
+![Filtro salvo na barra lateral de navegação](screenshots/filtro1-salvo.png)
 
 ---
 
@@ -62,11 +62,11 @@ lista está aberta na **Default view**. Em outras views, o campo
 lista vazia. Problema identificado durante a prática e resolvido trocando
 para a Default view antes de montar o filtro.
 
-![Filtro montado no painel - condições visíveis](prints/filtro2-condicoes.png)
+![Filtro montado no painel - condições visíveis](screenshots/filtro2-condicoes.png)
 
-![Lista com filtro aplicado - meus incidentes ativos](prints/filtro2-aplicado.png)
+![Lista com filtro aplicado - meus incidentes ativos](screenshots/filtro2-aplicado.png)
 
-![Filtro salvo na barra lateral de navegação](prints/filtro2-salvo.png)
+![Filtro salvo na barra lateral de navegação](screenshots/filtro2-salvo.png)
 
 ---
 

@@ -348,13 +348,13 @@ Use `g_user.hasRole('itil')` e `g_form.setVisible()`.
 Salve tudo em `entregaveis/prints/` com nomes claros:
 
 - `client-script-onload-codigo.png`
-  ![`client-script-onload-codigo.png`](/02-semana2-ui-scripts/entregaveis/prints/05-client-script-onload-codigo.png)
+  ![`client-script-onload-codigo.png`](../entregaveis/screenshots/05-client-script-onload-codigo.png)
 - `client-script-onload-funcionando.png`
-  ![- `client-script-onload-funcionando.png`](/02-semana2-ui-scripts/entregaveis/prints/06-client-script-onload-funcionando.png)
+  ![- `client-script-onload-funcionando.png`](../entregaveis/screenshots/06-client-script-onload-funcionando.png)
 - `client-script-onload-desafio-codigo.png`
-  ![- `client-script-onchange-codigo.png`](/02-semana2-ui-scripts/entregaveis/prints/07-client-script-onload-desafio-codigo.png)
+  ![- `client-script-onchange-codigo.png`](../entregaveis/screenshots/07-client-script-onload-desafio-codigo.png)
 - `client-script-onload-desafio-funcionando.png`
-  ![- `client-script-onchange-funcionando.png`](/02-semana2-ui-scripts/entregaveis/prints/08-client-script-onload-desafio-funcionando.png)
+  ![- `client-script-onchange-funcionando.png`](../entregaveis/screenshots/08-client-script-onload-desafio-funcionando.png)
 
 ---
 

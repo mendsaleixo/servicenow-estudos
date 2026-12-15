@@ -33,13 +33,13 @@ no backend da plataforma.
 
 ### Artigos Produzidos
 
-- [Business Rule básica (before insert, setAbortAction)](artigos/01-business-rules-basico.md)
-- [GlideRecord: consultas simples (get, query, addQuery)](artigos/02-gliderecord-consultas-simples.md)
-- [Script Include + GlideAjax (conceitual)](artigos/03-script-include-conceitual.md)
+- [Business Rule básica (before insert, setAbortAction)](artigos/01-business-rules-tipos.md)
+- [GlideRecord: consultas simples (get, query, addQuery)](artigos/02-gliderecord-consultas.md)
+- [Script Include + GlideAjax (conceitual)](artigos/03-script-include-glideAjax.md)
 
 ### Evidências
 
-- [Screenshots das implementações](entregaveis/prints/)
+- [Screenshots das implementações](entregaveis/)
 
 ### Update Set
 

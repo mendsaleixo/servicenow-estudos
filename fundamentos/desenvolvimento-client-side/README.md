@@ -37,7 +37,7 @@ no Service Desk.
 
 ### Evidências
 
-- [Screenshots das implementações](entregaveis/prints/)
+- [Screenshots das implementações](entregaveis/screenshots/)
 
 ### Update Set
 

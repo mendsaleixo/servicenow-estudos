@@ -48,7 +48,7 @@ Para tornar a simulação mais realista, foram criados previamente:
 **Setor Afetado:** TI
 **Impacto no Negócio:** Crítico
 
-![INC001 - Formulário completo](prints/INC001-formulario.png)
+![INC001 - Formulário completo](screenshots/INC001-formulario.png)
 
 ---
 
@@ -61,7 +61,7 @@ Para tornar a simulação mais realista, foram criados previamente:
 **Setor Afetado:** Financeiro
 **Impacto no Negócio:** Alto
 
-![INC002 - Formulário completo](prints/INC002-formulario.png)
+![INC002 - Formulário completo](screenshots/INC002-formulario.png)
 
 ---
 
@@ -74,7 +74,7 @@ Para tornar a simulação mais realista, foram criados previamente:
 **Setor Afetado:** RH
 **Impacto no Negócio:** Crítico
 
-![INC003 - Formulário completo](prints/INC003-formulario.png)
+![INC003 - Formulário completo](screenshots/INC003-formulario.png)
 
 ---
 
@@ -87,7 +87,7 @@ Para tornar a simulação mais realista, foram criados previamente:
 **Setor Afetado:** Comercial
 **Impacto no Negócio:** Baixo
 
-![INC004 - Formulário completo](prints/INC004-formulario.png)
+![INC004 - Formulário completo](screenshots/INC004-formulario.png)
 
 ---
 
@@ -100,7 +100,7 @@ Para tornar a simulação mais realista, foram criados previamente:
 **Setor Afetado:** Comercial
 **Impacto no Negócio:** Médio
 
-![INC005 - Formulário completo](prints/INC005-formulario.png)
+![INC005 - Formulário completo](screenshots/INC005-formulario.png)
 
 ---
 
@@ -109,7 +109,7 @@ Para tornar a simulação mais realista, foram criados previamente:
 Print da lista completa mostrando os 5 incidentes com prioridade, estado
 e atribuição visíveis na Default view.
 
-![Lista de incidentes](prints/incidentes-lista.png)
+![Lista de incidentes](screenshots/incidentes-lista.png)
 
 ---
 

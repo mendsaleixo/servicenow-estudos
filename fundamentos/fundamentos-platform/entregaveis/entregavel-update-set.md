@@ -49,7 +49,7 @@ para ativá-lo.
 
 ## Print — Update Set ativo (In Progress)
 
-![Update Set criado e marcado como Current](prints/update-set-ativo.png)
+![Update Set criado e marcado como Current](screenshots/update-set-ativo.png)
 
 ---
 
@@ -58,7 +58,7 @@ para ativá-lo.
 Print da Related List **Customer Updates** mostrando os registros
 capturados automaticamente durante a semana.
 
-![Customer Updates - lista de customizações capturadas](prints/update-set-customer-updates.png)
+![Customer Updates - lista de customizações capturadas](screenshots/update-set-customer-updates.png)
 
 ---
 
@@ -67,7 +67,7 @@ capturados automaticamente durante a semana.
 Após o término de todas as customizações, o estado foi alterado para
 **Complete** — sinalizando que está pronto para ser transportado.
 
-![Update Set no estado Complete](prints/update-set-complete.png)
+![Update Set no estado Complete](screenshots/update-set-complete.png)
 
 ---
 
@@ -76,7 +76,7 @@ Após o término de todas as customizações, o estado foi alterado para
 Clique em **Export to XML** para gerar o arquivo transportável. O arquivo
 foi salvo em `update-sets/Semana1-Fundamentos.xml` no repositório.
 
-![Tela de exportação do Update Set como XML](prints/update-set-export.png)
+![Tela de exportação do Update Set como XML](screenshots/update-set-export.png)
 
 ---
 

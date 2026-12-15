@@ -9,10 +9,10 @@
 ## Checklist
 
 - [ ] ACLs: nível de tabela vs campo, operações (create/read/write/delete), role exigida, condition, script
-  - [LAB 02 — Desenvolvimento & Dados](../../projetos/aumiau-virada-servicenow/docs/LAB02.md) — ACLs por papel nas tabelas `x_aumiau_categoria`, `x_aumiau_produto`, `x_aumiau_ouvidoria` e `x_aumiau_pedido` (admin com acesso total, usuário com CRUD restrito)
+  - [LAB 02 — Desenvolvimento & Dados](https://github.com/mendsaleixo/sn-aumiau/blob/main/docs/LAB02.md) — ACLs por papel nas tabelas `x_aumiau_categoria`, `x_aumiau_produto`, `x_aumiau_ouvidoria` e `x_aumiau_pedido` (admin com acesso total, usuário com CRUD restrito)
 - [ ] Regra crítica: uma operação só é permitida se TODAS as ACLs aplicáveis forem satisfeitas — não basta satisfazer uma
 - [ ] Import Sets (tabelas de staging), Transform Maps, field mapping, coalesce, scheduled imports
-  - [Portal de Reparo de Computadores — README](../../projetos/portal-reparo-computador/README.md) — Import Sets está no roadmap (sprint PRC-06, ainda não iniciado nesta data)
+  - [Portal de Reparo de Computadores — README](https://github.com/mendsaleixo/sn-portal-reparo/blob/main/README.md) — Import Sets está no roadmap (sprint PRC-06, ainda não iniciado nesta data)
   - ⚠️ Gap de conteúdo: nenhum artigo/entregável próprio sobre Import Sets/Transform Maps ainda — reforçar via simulados
 - [ ] Update Sets: captura de configuração (não dados), local vs remoto, status "completed" antes de mover, batch install
   - [Update Sets (fundamentos)](../../fundamentos/fundamentos-platform/artigos/05-fundamentos-update-sets.md)

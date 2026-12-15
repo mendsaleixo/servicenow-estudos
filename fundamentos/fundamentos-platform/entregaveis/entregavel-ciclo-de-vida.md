@@ -17,7 +17,7 @@ documentando o que foi feito e por que em cada etapa.
 
 ## Estado 1 — New
 
-![INC001 - Estado New](prints/INC001-01-new.png)
+![INC001 - Estado New](screenshots/INC001-01-new.png)
 
 O incidente foi registrado com todos os campos de triagem preenchidos:
 categoria, subcategoria, impacto, urgência e grupo de atribuição. Preencher
@@ -43,7 +43,7 @@ cálculo de SLA funcionem corretamente desde o início do ciclo de vida.
 
 ## Estado 2 — In Progress
 
-![INC001 - Estado In Progress](prints/INC001-02-in-progress.png)
+![INC001 - Estado In Progress](screenshots/INC001-02-in-progress.png)
 
 O estado foi avançado para In Progress após o analista Bruno Carvalho
 assumir o atendimento. As Work Notes registram o diagnóstico inicial:
@@ -65,7 +65,7 @@ recebe. Usar o campo correto é uma boa prática ITIL.
 
 ## Estado 3 — Resolved
 
-![INC001 - Estado Resolved com Resolution Notes preenchidas](prints/INC001-03-resolved.png)
+![INC001 - Estado Resolved com Resolution Notes preenchidas](screenshots/INC001-03-resolved.png)
 
 O incidente foi resolvido após identificação da causa raiz e aplicação
 da correção. O campo Resolution Notes documenta o que foi feito — é o
@@ -88,7 +88,7 @@ e permite que incidentes similares sejam resolvidos mais rápido no futuro.
 
 ## Estado 4 — Closed
 
-![INC001 - Estado Closed](prints/INC001-04-closed.png)
+![INC001 - Estado Closed](screenshots/INC001-04-closed.png)
 
 O incidente foi fechado após confirmação de restauração do serviço. O
 fechamento formal encerra o SLA e registra o tempo total de resolução.

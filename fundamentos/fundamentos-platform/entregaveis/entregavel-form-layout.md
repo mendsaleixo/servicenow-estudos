@@ -60,15 +60,15 @@ Os campos foram criados diretamente na tabela `incident` via
 
 ## Prints — criação dos campos na tabela
 
-![Aba Columns da tabela incident com os dois novos campos visíveis](prints/form-campos-tabela.png)
+![Aba Columns da tabela incident com os dois novos campos visíveis](screenshots/form-campos-tabela.png)
 
 ---
 
 ## Prints — Choice Lists configuradas
 
-![Choice List do campo u_setor_afetado](prints/form-choices-setor.png)
+![Choice List do campo u_setor_afetado](screenshots/form-choices-setor.png)
 
-![Choice List do campo u_impacto_negocio](prints/form-choices-impacto.png)
+![Choice List do campo u_impacto_negocio](screenshots/form-choices-impacto.png)
 
 ---
 
@@ -80,7 +80,7 @@ Com os campos criados na tabela, eles foram adicionados ao formulário via
 Os dois campos foram posicionados logo abaixo de Short Description e Priority,
 em uma ordem que faz sentido para o fluxo de preenchimento do atendente.
 
-![Form Layout com os campos na posição correta](prints/form-layout-configurado.png)
+![Form Layout com os campos na posição correta](screenshots/form-layout-configurado.png)
 
 ---
 
@@ -90,7 +90,7 @@ Print de um incidente aberto mostrando os dois campos com valores
 selecionados, confirmando que o formulário, as choices e o layout
 estão funcionando corretamente.
 
-![Incidente com Setor Afetado e Impacto no Negócio preenchidos](prints/form-campos-funcionando.png)
+![Incidente com Setor Afetado e Impacto no Negócio preenchidos](screenshots/form-campos-funcionando.png)
 
 ---
 

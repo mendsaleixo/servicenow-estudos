@@ -58,9 +58,9 @@ abriria sem o campo obrigatório.
 
 ## Prints — configuração
 
-![UI Policy - aba principal com condição configurada](prints/ui-policy-configuracao.png)
+![UI Policy - aba principal com condição configurada](screenshots/ui-policy-configuracao.png)
 
-![UI Policy - aba UI Policy Actions com campo Mandatory = true](prints/ui-policy-action.png)
+![UI Policy - aba UI Policy Actions com campo Mandatory = true](screenshots/ui-policy-action.png)
 
 ---
 
@@ -69,12 +69,12 @@ abriria sem o campo obrigatório.
 Formulário com **Priority = 1 - Critical**: campo Setor Afetado exibe
 asterisco vermelho indicando obrigatoriedade.
 
-![Formulário com Priority Critical - asterisco vermelho no Setor Afetado](prints/ui-policy-funcionando.png)
+![Formulário com Priority Critical - asterisco vermelho no Setor Afetado](screenshots/ui-policy-funcionando.png)
 
 Formulário com **Priority = 2 - High**: campo Setor Afetado sem asterisco,
 confirmando que o Reverse if false funcionou corretamente.
 
-![Formulário com Priority High - campo sem asterisco](prints/ui-policy-reverse.png)
+![Formulário com Priority High - campo sem asterisco](screenshots/ui-policy-reverse.png)
 
 ---
 
