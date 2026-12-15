@@ -8,12 +8,14 @@ Material de estudo organizado por bloco temático para a certificação **Certif
 
 ## Blocos
 
-| Bloco                                                  | Tópico principal                     | Peso na prova | Status       |
-| ------------------------------------------------------ | ------------------------------------ | ------------- | ------------ |
-| [Bloco 1](bloco-1-platform-ui/README.md)               | The ServiceNow Platform & UI         | ~12%          | Não iniciado |
-| [Bloco 2](bloco-2-database-architecture/README.md)     | The Database & Table Architecture    | ~15%          | Não iniciado |
-| [Bloco 3](bloco-3-data-access-configuration/README.md) | Data, Access & Configuration         | ~42%          | Não iniciado |
-| [Bloco 4](bloco-4-catalog-workflows-reports/README.md) | Service Catalog, Workflows & Reports | ~31%          | Não iniciado |
+| Bloco | Tópico principal | Peso na prova |
+|---|---|---|
+| [Bloco 1](bloco-1-platform-ui/README.md) | The ServiceNow Platform & UI | ~12% |
+| [Bloco 2](bloco-2-database-architecture/README.md) | The Database & Table Architecture | ~15% |
+| [Bloco 3](bloco-3-data-access-configuration/README.md) | Data, Access & Configuration | ~42% |
+| [Bloco 4](bloco-4-catalog-workflows-reports/README.md) | Service Catalog, Workflows & Reports | ~31% |
+
+Status: trilha oficial concluída e simulados feitos; agora revisando os erros antes da prova.
 
 > Percentuais de referência conforme o _ServiceNow CSA Exam Blueprint_ mais recente; conferir sempre a versão vigente no momento do agendamento da prova, pois a distribuição de peso pode mudar entre versões do exame.
 
@@ -30,31 +32,7 @@ Depois de estudar um bloco pelo checklist, pratique com questões reais de simul
 | Bloco 3 — Data, Access & Configuration  | [questoes-praticas.md](bloco-3-data-access-configuration/questoes-praticas.md) |
 | Bloco 4 — Catalog, Workflows & Reports  | [questoes-praticas.md](bloco-4-catalog-workflows-reports/questoes-praticas.md) |
 
-### Como adicionar novas questões
-
-Cole o texto bruto da questão (enunciado, alternativas e explicações — do jeito que aparece no simulado) e peça para formatar no arquivo do bloco correspondente. O padrão de cada questão é:
-
-```markdown
-### Qn — tema curto
-
-Enunciado da pergunta.
-
-- [ ] Alternativa 1
-- [ ] Alternativa 2
-- [ ] Alternativa 3
-
-<details>
-<summary>💡 Ver resposta e explicação</summary>
-
-✅ **Alternativa correta** — por que está certa
-❌ Alternativa errada — por que está errada
-
-</details>
-
----
-```
-
-Questões que não se encaixam claramente em nenhum bullet do checklist (ex: CMDB, Knowledge Management) entram no bloco mais próximo, com uma nota explicando a conexão.
+Questões que não se encaixam claramente em nenhum bloco (ex: CMDB, Knowledge Management) entram no bloco mais próximo, com uma nota explicando a conexão.
 
 ---
 
