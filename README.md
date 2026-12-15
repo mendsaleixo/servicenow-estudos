@@ -8,6 +8,7 @@ Desenvolvedor ServiceNow júnior. Aqui estão os desafios que entreguei em bootc
 |---|---|---|
 | [Mentorship Program](projetos/mentorship-program-aoop) | 14º Bootcamp Shark · Aoop (nov/2026) | Employee Center, Record Producer, aprovação no Flow Designer, ACLs por papel |
 | [AuMiau Pet Shop](projetos/aumiau-virada-servicenow) | Virada ServiceNow 2 · 4MATT (ago/2026) | Aplicação escopada, importação de dados, catálogo, Flow Designer, Service Portal, dashboard |
+| [Toy Store](projetos/toy-store-virada-servicenow) | Virada ServiceNow 1 · 4MATT (fev–mar/2026) | Source Control, REST Message, aprovação no Flow Designer, Service Portal, Workspace |
 
 ## Projetos de treino
 
